@@ -55,15 +55,6 @@ class DataEntryProcessorCharacterizationTest {
                 processor.run( "Appointment at 9am with Dr. Grey"));
     }
 
-    // Edge test cases
-    // After refactoring: delete unknownType_returnsFallback (no type string anymore),
-    // keep noStrategyConfigured_runThrows unchanged (it already uses run()).
-
-    // @Test
-    // void unknownType_returnsFallback() {
-    //     assertEquals("Unknown data type!", processor.process("lab", "whatever"));
-    // }
-
     @Test
     void noStrategyConfigured_runThrows() {
         assertThrows(IllegalStateException.class, () -> processor.run("anything"));

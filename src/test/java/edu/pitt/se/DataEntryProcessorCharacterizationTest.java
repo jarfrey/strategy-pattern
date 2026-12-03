@@ -14,7 +14,6 @@ class DataEntryProcessorCharacterizationTest {
     void patient_validRecord_anonymizesName() {
         processor.setStrategy(new PatientDataStrategy());
         String out = processor.run("Name: Katie Bryce, Condition: unknown");
-        // String out = processor.process("patient", "Name: Katie Bryce, Condition: unknown");
         assertEquals("[PATIENT] Name: *****, Condition: unknown", out);
     }
 

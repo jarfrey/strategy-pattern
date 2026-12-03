@@ -7,8 +7,8 @@ public class StrategyPatternDemo {
 
         // TODO: Uncomment, no need to make additional changes
 
-        // processor.setStrategy(new PatientDataStrategy());
-        // System.out.println(processor.run("Name: Katie Bryce, Condition: unknown"));
+        processor.setStrategy(new PatientDataStrategy());
+        System.out.println(processor.run("Name: Katie Bryce, Condition: unknown"));
 
         // processor.setStrategy(new PhysicianNotesStrategy());
         // System.out.println(processor.run("pt reports uhm pain in left ankle"));
